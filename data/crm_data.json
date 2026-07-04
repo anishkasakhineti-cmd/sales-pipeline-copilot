@@ -1,0 +1,76 @@
+{
+  "leads": [
+    {
+      "lead_id": "L-1001",
+      "company": "Brightside Retail Co.",
+      "contact_name": "Priya Nair",
+      "contact_email": "priya.nair@brightsideretail.example",
+      "contact_phone": "+91-98450-11223",
+      "stage": "qualified",
+      "deal_value_usd": 42000,
+      "last_activity_date": "2026-06-18",
+      "last_activity_note": "Requested pricing for 200 seats",
+      "engagement_score": 78
+    },
+    {
+      "lead_id": "L-1002",
+      "company": "Northwind Logistics",
+      "contact_name": "Daniel Okafor",
+      "contact_email": "d.okafor@northwindlogistics.example",
+      "contact_phone": "+1-415-555-0199",
+      "stage": "proposal_sent",
+      "deal_value_usd": 118000,
+      "last_activity_date": "2026-06-02",
+      "last_activity_note": "Sent proposal v2, awaiting legal review",
+      "engagement_score": 55
+    },
+    {
+      "lead_id": "L-1003",
+      "company": "Verdant Agri Systems",
+      "contact_name": "Meera Krishnan",
+      "contact_email": "meera.k@verdantagri.example",
+      "contact_phone": "+91-90080-33441",
+      "stage": "new",
+      "deal_value_usd": 15500,
+      "last_activity_date": "2026-06-25",
+      "last_activity_note": "Signed up for product demo",
+      "engagement_score": 40
+    },
+    {
+      "lead_id": "L-1004",
+      "company": "Solstice Health Group",
+      "contact_name": "Tom Baker",
+      "contact_email": "tom.baker@solsticehealth.example",
+      "contact_phone": "+44-20-7946-0958",
+      "stage": "proposal_sent",
+      "deal_value_usd": 76000,
+      "last_activity_date": "2026-05-10",
+      "last_activity_note": "No response after proposal, two follow-ups sent",
+      "engagement_score": 22
+    },
+    {
+      "lead_id": "L-1005",
+      "company": "Kestrel Manufacturing",
+      "contact_name": "Aiko Tanaka",
+      "contact_email": "aiko.tanaka@kestrelmfg.example",
+      "contact_phone": "+81-3-1234-5678",
+      "stage": "qualified",
+      "deal_value_usd": 61000,
+      "last_activity_date": "2026-06-27",
+      "last_activity_note": "Positive call, wants ROI case study",
+      "engagement_score": 84
+    },
+    {
+      "lead_id": "L-1006",
+      "company": "Blue Harbor Financial",
+      "contact_name": "Carlos Mendes",
+      "contact_email": "carlos.mendes@blueharborfin.example",
+      "contact_phone": "+1-212-555-0142",
+      "stage": "new",
+      "deal_value_usd": 9800,
+      "last_activity_date": "2026-06-29",
+      "last_activity_note": "Downloaded whitepaper, no direct contact yet",
+      "engagement_score": 18
+    }
+  ]
+}
